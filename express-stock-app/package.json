@@ -1,0 +1,21 @@
+{
+  "name": "express-stock-app",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Kennedy Ellis",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
